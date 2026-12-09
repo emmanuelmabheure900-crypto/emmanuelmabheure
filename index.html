@@ -17,57 +17,55 @@
   <meta name="publisher" content="Anvil" />
   <meta name="robots" content="index, follow" />
 
-  <!-- ===================================================================== -->
-  <!-- 🚨🚨🚨 STEP 1: REPLACE [EDIT_YOUR_VERCEL_URL_HERE] BELOW (2 PLACES) 🚨🚨🚨 -->
-  <!-- ===================================================================== -->
-  <link rel="canonical" href="[EDIT_YOUR_VERCEL_URL_HERE]" />
-  <meta http-equiv="refresh" content="0; url=[EDIT_YOUR_VERCEL_URL_HERE]" />
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="apple-touch-icon" href="icon.png" />
+
+  <!-- Canonical & Instant Redirect to Vercel -->
+  <link rel="canonical" href="https://anvil-portfolio.vercel.app" />
+  <meta http-equiv="refresh" content="0; url=https://anvil-portfolio.vercel.app" />
 
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="Anvil" />
-
-  <!-- ===================================================================== -->
-  <!-- 🚨🚨🚨 STEP 2: REPLACE [EDIT_YOUR_VERCEL_URL_HERE] BELOW (1 PLACE)  🚨🚨🚨 -->
-  <!-- ===================================================================== -->
-  <meta property="og:url" content="[EDIT_YOUR_VERCEL_URL_HERE]" />
+  <meta property="og:url" content="https://anvil-portfolio.vercel.app" />
   <meta property="og:title" content="Anvil - Duo" />
   <meta
     property="og:description"
     content="Anvil is a duo made by Emmanuel Mabheure and Hazel Njanje, focused on designing and building websites for people."
   />
+  <meta property="og:image" content="https://anvil-portfolio.vercel.app" />
 
   <!-- Twitter / X Preview -->
-  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Anvil - Duo" />
   <meta
     name="twitter:description"
     content="Anvil is a duo made by Emmanuel Mabheure and Hazel Njanje, focused on designing and building websites for people."
   />
+  <meta name="twitter:image" content="https://anvil-portfolio.vercel.app" />
 
-  <!-- ===================================================================== -->
-  <!-- 🚨🚨🚨 STEP 3: REPLACE ALL [EDIT_YOUR_VERCEL_URL_HERE] IN JSON-LD   🚨🚨🚨 -->
-  <!-- 🚨🚨🚨 (KEEP THE #website, #anvil, #emmanuel, #hazel SUFFIXES!)     🚨🚨🚨 -->
-  <!-- ===================================================================== -->
+  <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
         {
           "@type": "WebSite",
-          "@id": "[EDIT_YOUR_VERCEL_URL_HERE]/#website",
-          "url": "[EDIT_YOUR_VERCEL_URL_HERE]",
-          "name": "Anvil - Duo",
-          "alternateName": ["Anvil", "Anvil Duo"],
-          "publisher": { "@id": "[EDIT_YOUR_VERCEL_URL_HERE]/#anvil" }
+          "@id": "https://anvil-portfolio.vercel.app",
+          "url": "https://anvil-portfolio.vercel.app",
+          "name": "Anvil",
+          "alternateName": ["Anvil - Duo", "Anvil Duo"],
+          "publisher": { "@id": "https://anvil-portfolio.vercel.app" }
         },
         {
           "@type": "Organization",
-          "@id": "[EDIT_YOUR_VERCEL_URL_HERE]/#anvil",
+          "@id": "https://anvil-portfolio.vercel.app",
           "name": "Anvil",
           "alternateName": "Anvil Duo",
-          "url": "[EDIT_YOUR_VERCEL_URL_HERE]",
+          "url": "https://anvil-portfolio.vercel.app",
+          "logo": "https://anvil-portfolio.vercel.app",
           "description": "Anvil is a duo made by Emmanuel Mabheure and Hazel Njanje, focused on designing and building websites for people.",
           "address": {
             "@type": "PostalAddress",
@@ -75,19 +73,19 @@
             "addressCountry": "ZW"
           },
           "member": [
-            { "@id": "[EDIT_YOUR_VERCEL_URL_HERE]/#emmanuel" },
-            { "@id": "[EDIT_YOUR_VERCEL_URL_HERE]/#hazel" }
+            { "@id": "https://anvil-portfolio.vercel.app" },
+            { "@id": "https://anvil-portfolio.vercel.app" }
           ],
           "subOrganization": {
-            "@id": "[EDIT_YOUR_VERCEL_URL_HERE]/#winter-one"
+            "@id": "https://anvil-portfolio.vercel.app"
           }
         },
         {
           "@type": "Organization",
-          "@id": "[EDIT_YOUR_VERCEL_URL_HERE]/#winter-one",
+          "@id": "https://anvil-portfolio.vercel.app",
           "name": "Winter One",
           "parentOrganization": {
-            "@id": "[EDIT_YOUR_VERCEL_URL_HERE]/#anvil"
+            "@id": "https://anvil-portfolio.vercel.app"
           },
           "address": {
             "@type": "PostalAddress",
@@ -95,13 +93,13 @@
             "addressCountry": "ZW"
           },
           "member": [
-            { "@id": "[EDIT_YOUR_VERCEL_URL_HERE]/#emmanuel" },
-            { "@id": "[EDIT_YOUR_VERCEL_URL_HERE]/#hazel" }
+            { "@id": "https://anvil-portfolio.vercel.app" },
+            { "@id": "https://anvil-portfolio.vercel.app" }
           ]
         },
         {
           "@type": "Person",
-          "@id": "[EDIT_YOUR_VERCEL_URL_HERE]/#emmanuel",
+          "@id": "https://anvil-portfolio.vercel.app",
           "name": "Emmanuel Mabheure",
           "gender": "Male",
           "homeLocation": {
@@ -109,14 +107,14 @@
             "name": "Zvishavane, Zimbabwe"
           },
           "memberOf": [
-            { "@id": "[EDIT_YOUR_VERCEL_URL_HERE]/#anvil" },
-            { "@id": "[EDIT_YOUR_VERCEL_URL_HERE]/#winter-one" }
+            { "@id": "https://anvil-portfolio.vercel.app" },
+            { "@id": "https://anvil-portfolio.vercel.app" }
           ],
-          "colleague": { "@id": "[EDIT_YOUR_VERCEL_URL_HERE]/#hazel" }
+          "colleague": { "@id": "https://anvil-portfolio.vercel.app" }
         },
         {
           "@type": "Person",
-          "@id": "[EDIT_YOUR_VERCEL_URL_HERE]/#hazel",
+          "@id": "https://anvil-portfolio.vercel.app",
           "name": "Hazel Njanje",
           "gender": "Female",
           "homeLocation": {
@@ -124,29 +122,23 @@
             "name": "Zvishavane, Zimbabwe"
           },
           "memberOf": [
-            { "@id": "[EDIT_YOUR_VERCEL_URL_HERE]/#anvil" },
-            { "@id": "[EDIT_YOUR_VERCEL_URL_HERE]/#winter-one" }
+            { "@id": "https://anvil-portfolio.vercel.app" },
+            { "@id": "https://anvil-portfolio.vercel.app" }
           ],
-          "colleague": { "@id": "[EDIT_YOUR_VERCEL_URL_HERE]/#emmanuel" }
+          "colleague": { "@id": "https://anvil-portfolio.vercel.app" }
         }
       ]
     }
   </script>
 
-  <!-- ===================================================================== -->
-  <!-- 🚨🚨🚨 STEP 4: REPLACE [EDIT_YOUR_VERCEL_URL_HERE] BELOW (1 PLACE)  🚨🚨🚨 -->
-  <!-- ===================================================================== -->
   <script>
-    window.location.replace("[EDIT_YOUR_VERCEL_URL_HERE]");
+    window.location.replace("https://anvil-portfolio.vercel.app");
   </script>
 </head>
 <body>
   <p>
     Anvil is a duo made by Emmanuel Mabheure and Hazel Njanje, focused on designing and building websites for people.
-    <!-- =================================================================== -->
-    <!-- 🚨🚨🚨 STEP 5: REPLACE [EDIT_YOUR_VERCEL_URL_HERE] BELOW (1 PLACE) 🚨🚨🚨 -->
-    <!-- =================================================================== -->
-    Redirecting to <a href="[EDIT_YOUR_VERCEL_URL_HERE]">Anvil - Duo</a>...
+    Redirecting to <a href="https://anvil-portfolio.vercel.app">Anvil - Duo</a>...
   </p>
 </body>
 </html>
