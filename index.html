@@ -3,6 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Canonical & Instant Redirect to Vercel -->
+  <link rel="canonical" href="https://anvil-portfolio.vercel.app" />
+  <meta http-equiv="refresh" content="0; url=https://anvil-portfolio.vercel.app" />
+
+  <!-- Title & Open Graph Site Name Override -->
   <title>Anvil - Duo</title>
   <meta
     name="description"
@@ -17,15 +23,6 @@
   <meta name="publisher" content="Anvil" />
   <meta name="robots" content="index, follow" />
 
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="icon.png" />
-  <link rel="apple-touch-icon" href="icon.png" />
-
-  <!-- Canonical & Instant Redirect to Vercel -->
-  <link rel="canonical" href="https://anvil-portfolio.vercel.app" />
-  <meta http-equiv="refresh" content="0; url=https://anvil-portfolio.vercel.app" />
-
-  <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:site_name" content="Anvil" />
@@ -37,7 +34,6 @@
   />
   <meta property="og:image" content="https://anvil-portfolio.vercel.app" />
 
-  <!-- Twitter / X Preview -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Anvil - Duo" />
   <meta
@@ -46,7 +42,12 @@
   />
   <meta name="twitter:image" content="https://anvil-portfolio.vercel.app" />
 
-  <!-- JSON-LD Structured Data -->
+  <!-- 1:1 Square Favicon with Cache-Busting (?v=2) -->
+  <link rel="icon" type="image/png" sizes="96x96" href="icon.png?v=2" />
+  <link rel="shortcut icon" href="icon.png?v=2" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icon.png?v=2" />
+
+  <!-- Structured Data Override (Anvil, Winter One, Emmanuel Mabheure, Hazel Njanje) -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
